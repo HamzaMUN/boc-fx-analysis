@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --group dev
-      - run: uv run flake8 src tests
+      - run: uv run flake8 src tests scripts
 
   pytest:
     runs-on: ubuntu-latest
