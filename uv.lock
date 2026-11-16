@@ -9,7 +9,7 @@ resolution-markers = [
 
 [[package]]
 name = "boc-fx-analysis"
-version = "0.5.6"
+version = "0.5.7"
 source = { editable = "." }
 dependencies = [
     { name = "matplotlib" },
