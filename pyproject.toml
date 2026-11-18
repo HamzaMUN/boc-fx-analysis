@@ -1,6 +1,6 @@
 [project]
 name = "boc-fx-analysis"
-version = "0.5.7"
+version = "0.5.8"
 description = "Time-series analysis of daily G4 currency exchange rates, focusing on rolling volatility, statistical sensitivity, and tail shocks."
 readme = "README.md"
 requires-python = ">=3.14"
