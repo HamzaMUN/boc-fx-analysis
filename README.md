@@ -22,3 +22,27 @@ This project utilizes `uv` for dependency management and virtual environment iso
    ```bash
    source .venv/bin/activate
    ```
+
+## Reproducing Figures
+
+Data auto-fetches from the Bank of Canada Valet API on first run and caches to `data/raw/fx.csv`. No manual download needed.
+
+Build all 8 figures:
+```bash
+uv sync
+uv run python scripts/run_all.py
+```
+
+Or individually:
+```bash
+uv run python scripts/g4_trajectories.py
+uv run python scripts/log_returns.py
+uv run python scripts/rolling_volatility.py
+uv run python scripts/value_at_risk.py
+uv run python scripts/extremes_histogram.py
+uv run python scripts/sensitivity_heatmap.py
+uv run python scripts/extreme_clustering.py
+uv run python scripts/trend_regression.py
+```
+
+Outputs go to `figures/*.png` in report order.
